@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>امتحان اللغة الإنجليزية - الوحدتان 4 و 5 | الأستاذ محمد تيسير الخرشة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-light: #2563eb;
+      --accent: #0f766e;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --warning: #d97706;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      user-select: none;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* Official Header */
+    .official-header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.15);
+      margin-bottom: 20px;
+      border-bottom: 5px solid #f59e0b;
+    }
+
+    .official-header h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .official-header .teacher-name {
+      color: #fde68a;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+    }
+
+    .exam-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+    }
+
+    .meta-item span {
+      display: block;
+      color: #cbd5e1;
+      font-size: 0.8rem;
+    }
+
+    .meta-item strong {
+      color: #fff;
+      font-size: 0.95rem;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      margin-bottom: 20px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .hidden { display: none !important; }
+
+    /* Form */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--primary);
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      font-size: 1rem;
+      outline: none;
+      transition: 0.2s;
+      background: #fff;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--primary-light);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--primary-light); }
+
+    .btn-success {
+      background: var(--success);
+      color: #fff;
+    }
+    .btn-success:hover { background: #15803d; }
+
+    .btn-danger {
+      background: var(--danger);
+      color: #fff;
+    }
+    .btn-danger:hover { background: #b91c1c; }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+    .btn-outline:hover { background: #eff6ff; }
+
+    .warning-box {
+      background: #fffbeb;
+      border-right: 4px solid var(--warning);
+      padding: 14px;
+      border-radius: 8px;
+      margin: 16px 0;
+      font-size: 0.92rem;
+      color: #92400e;
+    }
+
+    /* Sticky Progress Bar */
+    .sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 12px 16px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.12);
+      margin-bottom: 20px;
+      border: 2px solid var(--primary);
+    }
+
+    .sticky-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .badge-info { background: #dbeafe; color: #1e40af; }
+    .badge-success { background: #dcfce7; color: #166534; }
+    .badge-danger { background: #fee2e2; color: #991b1b; }
+
+    .q-nav-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      max-height: 110px;
+      overflow-y: auto;
+      padding-bottom: 4px;
+    }
+
+    .q-num-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .q-num-btn:hover {
+      border-color: var(--primary);
+      background: #e0e7ff;
+    }
+
+    .q-num-btn.answered {
+      background: var(--success);
+      color: #fff;
+      border-color: #15803d;
+    }
+
+    /* Question Cards */
+    .question-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 18px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      scroll-margin-top: 170px;
+    }
+
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .q-title {
+      background: var(--primary);
+      color: #fff;
+      padding: 3px 12px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .q-tag {
+      background: #f1f5f9;
+      color: var(--muted);
+      padding: 3px 10px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .passage-box {
+      direction: ltr;
+      text-align: left;
+      background: #f8fafc;
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      font-size: 0.98rem;
+      line-height: 1.75;
+      color: #1e293b;
+      font-family: Georgia, 'Times New Roman', serif;
+    }
+
+    .passage-label {
+      direction: rtl;
+      text-align: right;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .q-text {
+      direction: ltr;
+      text-align: left;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: #0f172a;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      direction: ltr;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 14px;
+      border: 2px solid #e2e8f0;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.15s;
+      background: #fff;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      font-weight: 500;
+      font-size: 0.95rem;
+      margin-bottom: 0;
+      color: #1e293b;
+    }
+
+    .option-label:hover {
+      border-color: var(--primary-light);
+      background: #f8fafc;
+    }
+
+    .option-label input[type="radio"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .option-label.selected {
+      border-color: var(--primary);
+      background: #eff6ff;
+      font-weight: 700;
+    }
+
+    /* Review styles */
+    .review-correct {
+      border: 2px solid var(--success) !important;
+      background: #f0fdf4 !important;
+      color: #166534 !important;
+      font-weight: 700;
+    }
+
+    .review-wrong {
+      border: 2px solid var(--danger) !important;
+      background: #fef2f2 !important;
+      color: #991b1b !important;
+      font-weight: 700;
+    }
+
+    /* Result Box */
+    .score-banner {
+      text-align: center;
+      padding: 28px;
+      background: linear-gradient(135deg, #0f766e 0%, #1e3a8a 100%);
+      color: #fff;
+      border-radius: 14px;
+      margin-bottom: 20px;
+    }
+
+    .score-banner .big-score {
+      font-size: 2.8rem;
+      font-weight: 800;
+      margin: 8px 0;
+      color: #fde68a;
+    }
+
+    /* Teacher Portal Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      text-align: center;
+    }
+
+    th {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+    }
+
+    tr:nth-child(even) { background: #f8fafc; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background: #fff;
+      border-radius: 14px;
+      padding: 24px;
+      max-width: 440px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-box h3 {
+      color: var(--danger);
+      margin-bottom: 10px;
+      font-size: 1.25rem;
+    }
+
+    .top-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 10px;
+    }
+
+    .footer-note {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin: 24px 0 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="top-actions">
+      <button class="btn btn-outline" id="openTeacherBtn" style="padding: 8px 14px; font-size: 0.9rem;">
+        بوابة المعلم 🔒
+      </button>
+    </div>
+
+    <!-- Official Header -->
+    <header class="official-header">
+      <h1>امتحان اللغة الإنجليزية الإلكتروني — الوحدتان الرابعة والخامسة + القطعة</h1>
+      <div class="teacher-name">إعداد المعلم: محمد تيسير الخرشة | مدرسة الحسينية الثانوية للبنين</div>
+      <div class="exam-meta">
+        <div class="meta-item"><span>المبحث</span><strong>اللغة الإنجليزية</strong></div>
+        <div class="meta-item"><span>الصف</span><strong>الأول ثانوي / التوجيهي</strong></div>
+        <div class="meta-item"><span>العلامة العظمى</span><strong>100 علامة</strong></div>
+        <div class="meta-item"><span>عدد الأسئلة</span><strong>50 سؤالاً (43 + 7 قطعة)</strong></div>
+        <div class="meta-item"><span>درجة كل سؤال</span><strong>2 علامة</strong></div>
+      </div>
+    </header>
+
+    <!-- 1. Login Section -->
+    <section id="loginSection" class="card">
+      <h2 style="color: var(--primary); margin-bottom: 8px;">بيانات دخول الطالب</h2>
+      <p style="color: var(--muted); font-size: 0.95rem;">يرجى تعبئة جميع الحقول الإلزامية قبل بدء الامتحان:</p>
+
+      <div class="form-grid">
+        <div>
+          <label for="studentName">الاسم الثلاثي (إلزامي)</label>
+          <input type="text" id="studentName" placeholder="مثال: أحمد خالد محمد العلي" required />
+        </div>
+        <div>
+          <label for="studentSection">الشعبة / التخصص (إلزامي)</label>
+          <input type="text" id="studentSection" placeholder="مثال: الأول ثانوي أكاديمي - أ / بتك" required />
+        </div>
+      </div>
+
+      <div class="warning-box">
+        <strong>تعليمات هامة لمنع الغش:</strong>
+        <ul style="margin-right: 18px; margin-top: 4px;">
+          <li>يُمنع نسخ النصوص أو استخدام الزر الأيمن للفأرة.</li>
+          <li>يتم رصد أي خروج من صفحة الامتحان أو تبديل للتبويب تلقائياً.</li>
+          <li>عند تسجيل <strong>المخالفة الثالثة (3/3)</strong>، سيتم إرسال الامتحان تلقائياً وحساب العلامة.</li>
+          <li>تُخلط الأسئلة والخيارات عشوائياً لكل طالب، وتظهر الفقرة المخصصة فوق كل سؤال من أسئلة القطعة مباشرة.</li>
+        </ul>
+      </div>
+
+      <button class="btn btn-primary" id="startExamBtn" style="width: 100%; font-size: 1.1rem; padding: 14px;">
+        بدء الامتحان الآن 🚀
+      </button>
+    </section>
+
+    <!-- 2. Exam Section -->
+    <section id="examSection" class="hidden">
+      <div class="sticky-bar">
+        <div class="sticky-top-row">
+          <div>الطالب: <span id="displayStudentName" style="color: var(--primary);"></span></div>
+          <div>
+            <span class="badge badge-info">المجاب: <span id="answeredCount">0</span> / 50</span>
+            <span class="badge badge-danger" style="margin-right: 6px;">المخالفات: <span id="violationCount">0</span> / 3</span>
+          </div>
+        </div>
+        <div class="q-nav-grid" id="qNavGrid"></div>
+      </div>
+
+      <div id="questionsContainer"></div>
+
+      <div class="card" style="text-align: center;">
+        <p style="margin-bottom: 14px; font-weight: 700; color: var(--muted);">
+          تأكد من الإجابة عن جميع الأسئلة (الأرقام المظللة باللون الأخضر) قبل التسليم.
+        </p>
+        <button class="btn btn-success" id="submitExamBtn" style="font-size: 1.1rem; padding: 14px 36px;">
+          تسليم الامتحان وإظهار النتيجة ✅
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. Result & Review Section -->
+    <section id="resultSection" class="hidden">
+      <div class="score-banner">
+        <h2 id="resultStatusTitle">تم تسليم الامتحان بنجاح</h2>
+        <div class="big-score"><span id="finalScore">0</span> / 100</div>
+        <p id="resultDetails" style="font-size: 1rem;"></p>
+        <p id="dbSaveStatus" style="font-size: 0.88rem; margin-top: 8px; color: #e2e8f0;"></p>
+      </div>
+
+      <div style="text-align: center; margin-bottom: 20px;">
+        <button class="btn btn-primary" id="toggleReviewBtn">مراجعة الإجابات والتصحيح 👁️</button>
+      </div>
+
+      <div id="reviewContainer" class="hidden"></div>
+    </section>
+
+    <!-- 4. Teacher Portal Section -->
+    <section id="teacherSection" class="card hidden">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+        <h2 style="color: var(--primary);">لوحة المعلم — نتائج الطلاب</h2>
+        <button class="btn btn-outline" id="closeTeacherBtn">العودة للامتحان</button>
+      </div>
+
+      <div id="teacherAuthBox" style="margin-top: 16px; max-width: 400px;">
+        <label for="teacherPassInput">أدخل الرمز السري لبوابة المعلم:</label>
+        <div style="display: flex; gap: 8px;">
+          <input type="password" id="teacherPassInput" placeholder="الرمز السري" />
+          <button class="btn btn-primary" id="teacherLoginBtn">دخول</button>
+        </div>
+        <p id="teacherAuthError" style="color: var(--danger); font-size: 0.88rem; margin-top: 6px;"></p>
+      </div>
+
+      <div id="teacherDashboard" class="hidden" style="margin-top: 18px;">
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px;">
+          <button class="btn btn-primary" id="refreshResultsBtn">تحديث النتائج 🔄</button>
+          <button class="btn btn-success" id="exportCsvBtn">تصدير إلى Excel (CSV) 📥</button>
+          <button class="btn btn-danger" id="clearResultsBtn">مسح السجل بالكامل 🗑️</button>
+        </div>
+
+        <p id="teacherStats" style="font-weight: 700; color: var(--accent);"></p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>الاسم الثلاثي</th>
+                <th>الشعبة / التخصص</th>
+                <th>العلامة (من 100)</th>
+                <th>الصحيحة (من 50)</th>
+                <th>المخالفات</th>
+                <th>طريقة التسليم</th>
+                <th>التاريخ والوقت</th>
+              </tr>
+            </thead>
+            <tbody id="resultsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      جميع الحقوق محفوظة © 2026 — الأستاذ محمد تيسير الخرشة
+    </div>
+  </div>
+
+  <!-- Warning Modal -->
+  <div id="warningModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <h3>⚠️ تنبيه أمني — خروج من الصفحة</h3>
+      <p id="warningModalText" style="margin-bottom: 18px; font-weight: 600;"></p>
+      <button class="btn btn-danger" id="closeWarningModalBtn">موافق، العودة للامتحان</button>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // Firebase Configuration & Constants
+    // =========================================================================
+    const FIREBASE_BASE_URL = "https://mk-mk-mk-6a82c-default-rtdb.firebaseio.com";
+    const FIREBASE_PATH = "english_units4_5_sabriye";
+    const LOCAL_BACKUP_KEY = "mk_exam_results_" + FIREBASE_PATH;
+    const TEACHER_SECRET = "MK1978mk";
+    const MARK_PER_QUESTION = 2;
+    const MAX_VIOLATIONS = 3;
+
+    // =========================================================================
+    // Reading Passages (Sabriye Tenberken)
+    // =========================================================================
+    const PASSAGE_PART_1 = "German-born Sabriye Tenberken became blind at the age of 12. Life was not easy for her at her first school. She was desperate to fit in, but other children were often cruel to her and her teachers did not understand her needs. She often tried to hide her blindness until she went to a special boarding school for the blind. Here she realised that blind people were capable of doing the same things as everyone else. The school taught her to come to terms with being blind. She learnt various sports including horse riding and she also learnt how to read Braille. She quickly grew in confidence.";
+
+    const PASSAGE_PART_2 = "She later studied Tibetan at Bonn University. She learnt that many Tibetan people had problems with their eyesight, partly because of their diet but mainly because of the damaging sun at high altitudes. There was no Braille in Tibetan, so she decided to write a Tibetan Braille system. At first, she did this to help her with her own studies, but then she realised its potential to help people in the mountainous region of China.";
+
+    const PASSAGE_PART_3 = "She had always wanted to go to Tibet and when she was 26 she decided to pursue her dream and visit the country to introduce her Braille system to local people. Although she travelled with two Tibetans, it was tough for Sabriye to travel around rural parts of Tibet, but that did not put her off. Many people did not believe she was blind because she travelled by horse, and she was shocked to find how blind children were treated. Some were never allowed outside because their parents believed they would hurt themselves. So, she became determined to help them and word was quickly spread about the blind woman who also wanted to set up a school for the blind.";
+
+    const PASSAGE_PART_4 = "Sabriye later met Paul Kronenberg, who became her business partner. Together they set up a school, called Braille Without Borders. It has a vision to help blind children to adjust to their blindness and to learn many of the same skills that she had learnt as a girl. Sabriye realised that blindness has given her the opportunity to help people like herself. Her work has become famous and she was even nominated for the Nobel Peace Prize in 2005. She has also won awards for her work and has also written a book called My Path Leads to Tibet about her life and work.";
+
+    // =========================================================================
+    // Questions Bank: 50 Questions (43 Units 4 & 5 + 7 Reading Comprehension)
+    // =========================================================================
+    const rawQuestions = [
+      // --- Unit 4 Vocabulary (10) ---
+      { category: "Unit 4 - Vocabulary", q: "Why did a news report ----------- that social media accounts would close if users made a spelling mistake?", options: ["stated", "signs of strange", "suddenly gone up", "uncover"], answer: 0 },
+      { category: "Unit 4 - Vocabulary", q: "Why did egg companies want the newspaper to say egg prices had -----------?", options: ["stated", "signs of strange", "suddenly gone up", "uncover"], answer: 2 },
+      { category: "Unit 4 - Vocabulary", q: "How did the city newspaper ----------- the truth that the other city newspaper was copying its stories?", options: ["stated", "signs of strange", "suddenly gone up", "uncover"], answer: 3 },
+      { category: "Unit 4 - Vocabulary", q: "I’m responsible for creating all those ----------- headlines that attract attention.", options: ["clickbait", "go", "generate", "attention"], answer: 0 },
+      { category: "Unit 4 - Vocabulary", q: "If the posts I write ------- viral, that could mean hundreds of thousands of page views, which more advertising ----------- revenue for the news site.", options: ["clickbait / go", "go / generate", "generate / go", "attention / light"], answer: 1 },
+      { category: "Unit 4 - Vocabulary", q: "Articles published online need to be very brief because everyone has such a short --------- span these days.", options: ["clickbait", "go", "generate", "attention"], answer: 3 },
+      { category: "Unit 4 - Vocabulary", q: "The articles I write rarely shed much ------- on the key issues that have ------- the headlines.", options: ["light / hit", "hit / light", "generate / go", "attention / hit"], answer: 0 },
+      { category: "Unit 4 - Vocabulary", q: "Locals living on the street ------------ the allegation that they did anything illegal.", options: ["report", "refute", "come up with", "release"], answer: 1 },
+      { category: "Unit 4 - Vocabulary", q: "----------------, you don’t need any help with this – you’re doing brilliantly!", options: ["Obviously", "Foolishly", "Apparently", "Surely"], answer: 0 },
+      { category: "Unit 4 - Vocabulary", q: "The journalist ------------- his story was true, although it is difficult to believe him.", options: ["claimed", "posting", "fraud", "an enigma"], answer: 0 },
+
+      // --- Unit 4 Grammar (12) ---
+      { category: "Unit 4 - Grammar", q: "I --------------------- the website twice before I went to school.", options: ["had checked", "checked", "has checked", "checks"], answer: 0 },
+      { category: "Unit 4 - Grammar", q: "We --------------------- about the hoax at the time.", options: ["hasn’t known", "doesn’t know", "hadn’t known", "wasn’t knowing"], answer: 2 },
+      { category: "Unit 4 - Grammar", q: "She was tired because she --------------------- the news for hours.", options: ["had been watching", "has been watching", "have been watching", "has watched"], answer: 0 },
+      { category: "Unit 4 - Grammar", q: "No sooner --------------------- dinner than he got up and left.", options: ["had we eaten", "we had eaten", "we eaten had", "eaten we had"], answer: 0 },
+      { category: "Unit 4 - Grammar", q: "Scarcely --------------------- the newspaper when I saw a sensational story.", options: ["had I opened", "I had opened", "I have opened", "I will open"], answer: 0 },
+      { category: "Unit 4 - Grammar", q: "At no time --------------------- we were right.", options: ["we claimed", "did we claim", "we have claimed", "we had claimed"], answer: 1 },
+      { category: "Unit 4 - Grammar", q: "The story was false, but it went viral. (Choose the correct inversion)", options: ["Not only was the story false, but it also went viral.", "Not only the story was false, but it also went viral.", "Not only the story is false, but it also went viral.", "Not only were the story false, but it also went viral."], answer: 0 },
+      { category: "Unit 4 - Grammar", q: "I have never heard such a heart-warming story. (Choose the correct inversion)", options: ["Seldom have I heard such a heart-warming story.", "Seldom has I heard such a heart-warming story.", "Seldom I have heard such a heart-warming story.", "Seldom have I never heard such a heart-warming story."], answer: 0 },
+      { category: "Unit 4 - Grammar", q: "He didn’t realise the problems he’d caused. (Choose the correct inversion)", options: ["Little did he realise the problems he’d caused.", "Little has he realised the problems he’d caused.", "Little does he realise the problems he’d caused.", "Little had he realised the problems he’d caused."], answer: 0 },
+      { category: "Unit 4 - Grammar", q: "The protesters --------------------- outside the mine for two hours when the reporters arrived.", options: ["had been standing", "has been standing", "are standing", "is standing"], answer: 0 },
+      { category: "Unit 4 - Grammar", q: "The hikers ------------- in the mountains for six hours when they saw something strange.", options: ["had been walking", "have walked", "has walked", "walks"], answer: 0 },
+      { category: "Unit 4 - Grammar", q: "Under no circumstances ----------- do that again.", options: ["I will ever", "will I ever", "I will never", "will I never"], answer: 1 },
+
+      // --- Unit 5 Vocabulary (10) ---
+      { category: "Unit 5 - Vocabulary", q: "If you are ------------ , you can’t tell the difference between some colours.", options: ["eyesight", "colour-blind", "make out", "perceive"], answer: 1 },
+      { category: "Unit 5 - Vocabulary", q: "------------ are the tiny bumps on your tongue that allow you to recognise flavours.", options: ["Taste buds", "Hearing loss", "Make out", "Perceive"], answer: 0 },
+      { category: "Unit 5 - Vocabulary", q: "Ketchup was first created in ------------ in the sixth century.", options: ["Asia", "nuts", "poisonous", "the 1870s"], answer: 0 },
+      { category: "Unit 5 - Vocabulary", q: "In the 17th and 18th centuries, Europeans thought that tomatoes were ------------ .", options: ["Asia", "nuts", "poisonous", "the 1870s"], answer: 2 },
+      { category: "Unit 5 - Vocabulary", q: "The word “--------------” means steaks under the grill.", options: ["sizzle", "hum", "sticky", "spiky"], answer: 0 },
+      { category: "Unit 5 - Vocabulary", q: "The word “--------------” means a room full of switched-on computers.", options: ["sizzle", "hum", "sticky", "spiky"], answer: 1 },
+      { category: "Unit 5 - Vocabulary", q: "The ------------ cloth hurt the little girl’s face as her mother wiped her clean.", options: ["coarse", "silky", "fluffy", "smooth"], answer: 0 },
+      { category: "Unit 5 - Vocabulary", q: "Don’t touch that cactus. It’s super ------------ .", options: ["prickly", "sticky", "scent", "tough"], answer: 0 },
+      { category: "Unit 5 - Vocabulary", q: "There was no noise except for the ------------ of paper as the students began the test.", options: ["rustling", "sticky", "scent", "tough"], answer: 0 },
+      { category: "Unit 5 - Vocabulary", q: "I don’t want to eat too late. The sentence that has a similar meaning is:", options: ["I’d rather not eat late.", "I prefer home-cooked meals to takeaways.", "Which would you rather do, eat inside or outside?", "I’m easy."], answer: 0 },
+
+      // --- Unit 5 Grammar (11) ---
+      { category: "Unit 5 - Grammar", q: "It’s normal for me to find cat hairs on my clothes.", options: ["I'm used to finding cat hairs on my clothes.", "I used to find cat hairs on my clothes.", "I was used to finding cat hairs on my clothes.", "I didn't used to find cat hairs on my clothes."], answer: 0 },
+      { category: "Unit 5 - Grammar", q: "Life on the island is slowly becoming normal for the family.", options: ["The family is (slowly) getting used to life on the island.", "The family was (slowly) getting used to life on the island.", "The family (slowly) getting used to life on the island.", "The family has been (slowly) getting used to life on the island."], answer: 0 },
+      { category: "Unit 5 - Grammar", q: "Asma didn’t like the smell of fish in the past.", options: ["Asma isn't used to like the smell of fish.", "Asma doesn't use to like the smell of fish.", "Asma didn’t use to like the smell of fish.", "Asma don’t use to like the smell of fish."], answer: 2 },
+      { category: "Unit 5 - Grammar", q: "I’m used to------------ short-sighted – it doesn’t bother me.", options: ["be", "being", "been", "is"], answer: 1 },
+      { category: "Unit 5 - Grammar", q: "My mum can’t stand------------ to loud music.", options: ["to listen", "listening", "listen", "to listening"], answer: 1 },
+      { category: "Unit 5 - Grammar", q: "I was surprised------------ that he’s colour-blind.", options: ["to hear", "hearing", "to hearing", "hear"], answer: 0 },
+      { category: "Unit 5 - Grammar", q: "I forgot to buy flowers. The speaker in the sentence above means that ........", options: ["I forgot, so I didn't buy any flowers.", "I bought the flowers, but then I forgot doing so.", "I forgot, so I bought some flowers.", "I bought the flowers, but then I didn’t forget it."], answer: 0 },
+      { category: "Unit 5 - Grammar", q: "I don't want you to study English philology. The sentence with the same meaning is:", options: ["I'd rather you don't study English philology.", "I'd rather you doesn't study English philology.", "I'd rather you didn't study English philology.", "I'd rather you wasn't study English philology."], answer: 2 },
+      { category: "Unit 5 - Grammar", q: "Do these grapes need------------?", options: ["to wash", "washed", "washes", "washing"], answer: 3 },
+      { category: "Unit 5 - Grammar", q: "My sister wouldn’t let me ------------- her new hoodie.", options: ["to borrow", "borrowing", "borrow", "borrowed"], answer: 2 },
+      { category: "Unit 5 - Grammar", q: "I really regret ------------- out last night as I’m exhausted this morning.", options: ["going", "to going", "go", "goes"], answer: 0 },
+
+      // --- Reading Comprehension: Sabriye Tenberken (7) ---
+      { category: "Reading Comprehension", passage: PASSAGE_PART_1, q: "Why was life not easy for Sabriye at her first school?", options: ["Other children were cruel to her and her teachers did not understand her needs.", "She had to learn Tibetan Braille alone.", "Her parents never allowed her outside.", "She did not like horse riding."], answer: 0 },
+      { category: "Reading Comprehension", passage: PASSAGE_PART_1, q: "What did the special boarding school for the blind teach Sabriye?", options: ["To hide her blindness from others.", "To come to terms with being blind.", "To study at Bonn University.", "To travel around rural Tibet by horse."], answer: 1 },
+      { category: "Reading Comprehension", passage: PASSAGE_PART_2, q: "What are the two main reasons why many Tibetan people had problems with their eyesight?", options: ["Their diet and the damaging sun at high altitudes.", "Lack of boarding schools and horse riding.", "Cold weather and living in Germany.", "Reading Braille and studying at university."], answer: 0 },
+      { category: "Reading Comprehension", passage: PASSAGE_PART_2, q: "At first, why did Sabriye decide to write a Tibetan Braille system?", options: ["To win the Nobel Peace Prize.", "To help her with her own studies.", "To start a business with Paul Kronenberg.", "To write her book My Path Leads to Tibet."], answer: 1 },
+      { category: "Reading Comprehension", passage: PASSAGE_PART_3, q: "Why did many people in Tibet NOT believe that Sabriye was blind?", options: ["Because she spoke Tibetan fluently.", "Because she travelled by horse.", "Because she read Braille quickly.", "Because she travelled with two Tibetans."], answer: 1 },
+      { category: "Reading Comprehension", passage: PASSAGE_PART_3, q: "Why were some blind children in Tibet never allowed outside?", options: ["Because their parents believed they would hurt themselves.", "Because it was too cold in the mountains.", "Because they were already studying at boarding school.", "Because they refused to learn Braille."], answer: 0 },
+      { category: "Reading Comprehension", passage: PASSAGE_PART_4, q: "What is the main vision of the school 'Braille Without Borders'?", options: ["To help blind children adjust to their blindness and learn skills.", "To teach sighted people how to ride horses.", "To publish books about Nobel Peace Prize nominees.", "To protect children from the damaging sun."], answer: 0 }
+    ];
+
+    // =========================================================================
+    // State Variables
+    // =========================================================================
+    let studentName = "";
+    let studentSection = "";
+    let shuffledQuestions = [];
+    let userAnswers = {}; // key: question index in shuffledQuestions, value: selected option index in shuffled options
+    let violations = 0;
+    let examActive = false;
+    let examSubmitted = false;
+    let submissionType = "تسليم يدوي";
+
+    // =========================================================================
+    // Utility Functions
+    // =========================================================================
+    function shuffleArray(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement("div");
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    // =========================================================================
+    // Anti-Cheat Guards
+    // =========================================================================
+    document.addEventListener("contextmenu", (e) => e.preventDefault());
+    document.addEventListener("copy", (e) => e.preventDefault());
+    document.addEventListener("cut", (e) => e.preventDefault());
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && ["c", "u", "s", "p", "a"].includes(e.key.toLowerCase())) {
+        e.preventDefault();
+      }
+    });
+
+    function registerViolation(reason) {
+      if (!examActive || examSubmitted) return;
+      violations++;
+      document.getElementById("violationCount").textContent = violations;
+
+      if (violations >= MAX_VIOLATIONS) {
+        submissionType = "إرسال تلقائي (مخالفة ثالثة)";
+        submitExam(true);
+      } else {
+        document.getElementById("warningModalText").textContent =
+          `تم رصد مخالفة: ${reason}. هذه المخالفة رقم (${violations} من ${MAX_VIOLATIONS}). عند المخالفة الثالثة سيتم إرسال امتحانك تلقائياً!`;
+        document.getElementById("warningModal").classList.remove("hidden");
+      }
+    }
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden && examActive && !examSubmitted) {
+        registerViolation("تبديل التبويب أو الخروج من صفحة الامتحان");
+      }
+    });
+
+    document.getElementById("closeWarningModalBtn").addEventListener("click", () => {
+      document.getElementById("warningModal").classList.add("hidden");
+    });
+
+    // =========================================================================
+    // Build & Render Exam
+    // =========================================================================
+    function prepareQuestions() {
+      const randomizedOrder = shuffleArray(rawQuestions);
+      shuffledQuestions = randomizedOrder.map((qObj) => {
+        const optionObjects = qObj.options.map((text, idx) => ({
+          text,
+          isCorrect: idx === qObj.answer
+        }));
+        return {
+          category: qObj.category,
+          passage: qObj.passage || null,
+          q: qObj.q,
+          options: shuffleArray(optionObjects)
+        };
+      });
+    }
+
+    function renderExam() {
+      const navGrid = document.getElementById("qNavGrid");
+      const container = document.getElementById("questionsContainer");
+      navGrid.innerHTML = "";
+      container.innerHTML = "";
+
+      shuffledQuestions.forEach((item, qIdx) => {
+        // Nav button
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "q-num-btn";
+        btn.id = `nav-btn-${qIdx}`;
+        btn.textContent = qIdx + 1;
+        btn.addEventListener("click", () => {
+          document.getElementById(`q-card-${qIdx}`).scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+        navGrid.appendChild(btn);
+
+        // Question card
+        const card = document.createElement("div");
+        card.className = "question-card";
+        card.id = `q-card-${qIdx}`;
+
+        let html = `
+          <div class="q-header">
+            <span class="q-title">سؤال ${qIdx + 1} (2 علامة)</span>
+            <span class="q-tag">${escapeHtml(item.category)}</span>
+          </div>
+        `;
+
+        if (item.passage) {
+          html += `
+            <div class="passage-label">اقرأ الفقرة التالية ثم أجب عن السؤال الذي يليها:</div>
+            <div class="passage-box">${escapeHtml(item.passage)}</div>
+          `;
+        }
+
+        html += `<div class="q-text">${escapeHtml(item.q)}</div><div class="options-grid">`;
+
+        const letters = ["A", "B", "C", "D"];
+        item.options.forEach((opt, optIdx) => {
+          html += `
+            <label class="option-label" id="opt-label-${qIdx}-${optIdx}">
+              <input type="radio" name="q_${qIdx}" value="${optIdx}" onchange="selectAnswer(${qIdx}, ${optIdx})" />
+              <span><strong>${letters[optIdx]})</strong> ${escapeHtml(opt.text)}</span>
+            </label>
+          `;
+        });
+
+        html += `</div>`;
+        card.innerHTML = html;
+        container.appendChild(card);
+      });
+    }
+
+    window.selectAnswer = function(qIdx, optIdx) {
+      if (examSubmitted) return;
+      userAnswers[qIdx] = optIdx;
+
+      // Highlight selected option
+      shuffledQuestions[qIdx].options.forEach((_, idx) => {
+        const lbl = document.getElementById(`opt-label-${qIdx}-${idx}`);
+        if (lbl) lbl.classList.toggle("selected", idx === optIdx);
+      });
+
+      // Mark nav button green
+      const navBtn = document.getElementById(`nav-btn-${qIdx}`);
+      if (navBtn) navBtn.classList.add("answered");
+
+      document.getElementById("answeredCount").textContent = Object.keys(userAnswers).length;
+    };
+
+    // =========================================================================
+    // Start Exam
+    // =========================================================================
+    document.getElementById("startExamBtn").addEventListener("click", () => {
+      const nameVal = document.getElementById("studentName").value.trim();
+      const secVal = document.getElementById("studentSection").value.trim();
+
+      if (nameVal.length < 5) {
+        alert("يرجى إدخال الاسم الثلاثي بشكل صحيح.");
+        return;
+      }
+      if (!secVal) {
+        alert("يرجى إدخال الشعبة أو التخصص.");
+        return;
+      }
+
+      studentName = nameVal;
+      studentSection = secVal;
+      document.getElementById("displayStudentName").textContent = `${studentName} (${studentSection})`;
+
+      prepareQuestions();
+      renderExam();
+
+      document.getElementById("loginSection").classList.add("hidden");
+      document.getElementById("examSection").classList.remove("hidden");
+      document.getElementById("openTeacherBtn").classList.add("hidden");
+      examActive = true;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // =========================================================================
+    // Submit Exam & Save Results
+    // =========================================================================
+    document.getElementById("submitExamBtn").addEventListener("click", () => {
+      const answered = Object.keys(userAnswers).length;
+      if (answered < shuffledQuestions.length) {
+        const confirmSubmit = confirm(
+          `لقد أجبت عن ${answered} سؤالاً من أصل ${shuffledQuestions.length}. هل أنت متأكد من تسليم الامتحان؟`
+        );
+        if (!confirmSubmit) return;
+      }
+      submitExam(false);
+    });
+
+    async function submitExam(isAuto) {
+      if (examSubmitted) return;
+      examSubmitted = true;
+      examActive = false;
+
+      let correctCount = 0;
+      shuffledQuestions.forEach((item, qIdx) => {
+        const chosenIdx = userAnswers[qIdx];
+        if (chosenIdx !== undefined && item.options[chosenIdx].isCorrect) {
+          correctCount++;
+        }
+      });
+
+      const finalScore = correctCount * MARK_PER_QUESTION;
+      const nowStr = new Date().toLocaleString("ar-JO");
+
+      const record = {
+        name: studentName,
+        section: studentSection,
+        score: finalScore,
+        correct: correctCount,
+        totalQuestions: shuffledQuestions.length,
+        violations: violations,
+        submissionType: isAuto ? "إرسال تلقائي (مخالفة ثالثة)" : submissionType,
+        timestamp: nowStr
+      };
+
+      // Update UI
+      document.getElementById("examSection").classList.add("hidden");
+      document.getElementById("resultSection").classList.remove("hidden");
+      document.getElementById("openTeacherBtn").classList.remove("hidden");
+
+      document.getElementById("resultStatusTitle").textContent = isAuto
+        ? "تم إرسال الامتحان تلقائياً بسبب تجاوز الحد المسموح للمخالفات"
+        : "تم تسليم الامتحان بنجاح";
+      document.getElementById("finalScore").textContent = finalScore;
+      document.getElementById("resultDetails").textContent =
+        `الطالب: ${studentName} | الشعبة: ${studentSection} | الإجابات الصحيحة: ${correctCount} من ${shuffledQuestions.length} | المخالفات: ${violations}`;
+
+      buildReview();
+      await saveResult(record);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    async function saveResult(record) {
+      // 1. Local Backup
+      try {
+        const existing = JSON.parse(localStorage.getItem(LOCAL_BACKUP_KEY) || "[]");
+        existing.push(record);
+        localStorage.setItem(LOCAL_BACKUP_KEY, JSON.stringify(existing));
+      } catch (e) {}
+
+      // 2. Firebase Realtime Database
+      const statusEl = document.getElementById("dbSaveStatus");
+      try {
+        const res = await fetch(`${FIREBASE_BASE_URL}/${FIREBASE_PATH}.json`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(record)
+        });
+        if (res.ok) {
+          statusEl.textContent = "✅ تم حفظ نتيجتك في قاعدة بيانات المعلم بنجاح.";
+        } else {
+          statusEl.textContent = "⚠️ تم الحفظ محلياً (تعذر الاتصال بقاعدة البيانات حالياً).";
+        }
+      } catch (err) {
+        statusEl.textContent = "⚠️ تم الحفظ محلياً (يرجى التحقق من اتصال الإنترنت).";
+      }
+    }
+
+    function buildReview() {
+      const container = document.getElementById("reviewContainer");
+      container.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+
+      shuffledQuestions.forEach((item, qIdx) => {
+        const chosenIdx = userAnswers[qIdx];
+        const card = document.createElement("div");
+        card.className = "question-card";
+
+        let html = `
+          <div class="q-header">
+            <span class="q-title">سؤال ${qIdx + 1}</span>
+            <span class="badge ${chosenIdx !== undefined && item.options[chosenIdx].isCorrect ? 'badge-success' : 'badge-danger'}">
+              ${chosenIdx !== undefined && item.options[chosenIdx].isCorrect ? 'إجابة صحيحة (+2)' : 'إجابة خاطئة / غير مجابة (0)'}
+            </span>
+          </div>
+        `;
+
+        if (item.passage) {
+          html += `<div class="passage-box">${escapeHtml(item.passage)}</div>`;
+        }
+
+        html += `<div class="q-text">${escapeHtml(item.q)}</div><div class="options-grid">`;
+
+        item.options.forEach((opt, optIdx) => {
+          let cls = "option-label";
+          if (opt.isCorrect) cls += " review-correct";
+          else if (chosenIdx === optIdx && !opt.isCorrect) cls += " review-wrong";
+
+          html += `
+            <div class="${cls}">
+              <span><strong>${letters[optIdx]})</strong> ${escapeHtml(opt.text)} ${opt.isCorrect ? "✔" : (chosenIdx === optIdx ? "✘" : "")}</span>
+            </div>
+          `;
+        });
+
+        html += `</div>`;
+        card.innerHTML = html;
+        container.appendChild(card);
+      });
+    }
+
+    document.getElementById("toggleReviewBtn").addEventListener("click", () => {
+      const rev = document.getElementById("reviewContainer");
+      rev.classList.toggle("hidden");
+    });
+
+    // =========================================================================
+    // Teacher Portal
+    // =========================================================================
+    function openTeacherPortal() {
+      document.getElementById("loginSection").classList.add("hidden");
+      document.getElementById("examSection").classList.add("hidden");
+      document.getElementById("resultSection").classList.add("hidden");
+      document.getElementById("teacherSection").classList.remove("hidden");
+    }
+
+    document.getElementById("openTeacherBtn").addEventListener("click", openTeacherPortal);
+    document.getElementById("closeTeacherBtn").addEventListener("click", () => {
+      document.getElementById("teacherSection").classList.add("hidden");
+      if (examSubmitted) {
+        document.getElementById("resultSection").classList.remove("hidden");
+      } else {
+        document.getElementById("loginSection").classList.remove("hidden");
+      }
+    });
+
+    // Auto open if ?teacher=1
+    if (new URLSearchParams(window.location.search).get("teacher") === "1") {
+      openTeacherPortal();
+    }
+
+    document.getElementById("teacherLoginBtn").addEventListener("click", () => {
+      const pass = document.getElementById("teacherPassInput").value;
+      if (pass === TEACHER_SECRET) {
+        document.getElementById("teacherAuthBox").classList.add("hidden");
+        document.getElementById("teacherDashboard").classList.remove("hidden");
+        loadTeacherResults();
+      } else {
+        document.getElementById("teacherAuthError").textContent = "الرمز السري غير صحيح.";
+      }
+    });
+
+    let cachedResults = [];
+
+    async function loadTeacherResults() {
+      const tbody = document.getElementById("resultsTableBody");
+      const statsEl = document.getElementById("teacherStats");
+      tbody.innerHTML = `<tr><td colspan="8">جاري تحميل النتائج...</td></tr>`;
+
+      try {
+        const res = await fetch(`${FIREBASE_BASE_URL}/${FIREBASE_PATH}.json`);
+        const data = await res.json();
+        cachedResults = data ? Object.values(data) : [];
+      } catch (e) {
+        cachedResults = JSON.parse(localStorage.getItem(LOCAL_BACKUP_KEY) || "[]");
+      }
+
+      if (!cachedResults.length) {
+        tbody.innerHTML = `<tr><td colspan="8">لا توجد نتائج مسجلة بعد.</td></tr>`;
+        statsEl.textContent = "إجمالي المتقدمين: 0";
+        return;
+      }
+
+      const avg = (cachedResults.reduce((s, r) => s + Number(r.score || 0), 0) / cachedResults.length).toFixed(1);
+      statsEl.textContent = `إجمالي المتقدمين: ${cachedResults.length} | متوسط العلامات: ${avg} / 100`;
+
+      tbody.innerHTML = cachedResults.map((r, i) => `
+        <tr>
+          <td>${i + 1}</td>
+          <td>${escapeHtml(r.name || "")}</td>
+          <td>${escapeHtml(r.section || "")}</td>
+          <td><strong>${r.score ?? 0}</strong></td>
+          <td>${r.correct ?? 0}</td>
+          <td>${r.violations ?? 0}</td>
+          <td>${escapeHtml(r.submissionType || "")}</td>
+          <td>${escapeHtml(r.timestamp || "")}</td>
+        </tr>
+      `).join("");
+    }
+
+    document.getElementById("refreshResultsBtn").addEventListener("click", loadTeacherResults);
+
+    document.getElementById("exportCsvBtn").addEventListener("click", () => {
+      if (!cachedResults.length) {
+        alert("لا توجد بيانات لتصديرها.");
+        return;
+      }
+      const headers = ["#", "الاسم الثلاثي", "الشعبة/التخصص", "العلامة", "الإجابات الصحيحة", "المخالفات", "طريقة التسليم", "التاريخ والوقت"];
+      const rows = cachedResults.map((r, i) => [
+        i + 1,
+        `"${(r.name || "").replace(/"/g, '""')}"`,
+        `"${(r.section || "").replace(/"/g, '""')}"`,
+        r.score ?? 0,
+        r.correct ?? 0,
+        r.violations ?? 0,
+        `"${(r.submissionType || "").replace(/"/g, '""')}"`,
+        `"${(r.timestamp || "").replace(/"/g, '""')}"`
+      ]);
+      const csvContent = "\uFEFF" + [headers.join(","), ...rows.map(r => r.join(","))].join("\n");
+      const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `results_${FIREBASE_PATH}.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById("clearResultsBtn").addEventListener("click", async () => {
+      const ok = confirm("هل أنت متأكد من مسح جميع نتائج هذا الامتحان من قاعدة البيانات والسجل المحلي؟");
+      if (!ok) return;
+      try {
+        await fetch(`${FIREBASE_BASE_URL}/${FIREBASE_PATH}.json`, { method: "DELETE" });
+      } catch (e) {}
+      localStorage.removeItem(LOCAL_BACKUP_KEY);
+      loadTeacherResults();
+    });
+  </script>
+</body>
+</html>
